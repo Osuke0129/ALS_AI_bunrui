@@ -1,0 +1,5 @@
+numpy
+progressbar2
+dill
+multiprocess
+scikit-learn

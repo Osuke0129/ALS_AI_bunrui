@@ -1,0 +1,13 @@
+Best Parameters: {'leakingRate': 0.11340960032338149, 'n_reservoir': 1500}
+Mean Accuracy: 0.9449 (+/- 0.0175)
+
+                    precision    recall  f1-score   support
+
+             chest       0.92      0.98      0.95       346
+             knees       0.97      0.95      0.96       324
+change of position       0.92      0.89      0.91       319
+            pillow       0.97      0.97      0.97       317
+
+          accuracy                           0.94      1306
+         macro avg       0.95      0.94      0.94      1306
+      weighted avg       0.95      0.94      0.94      1306

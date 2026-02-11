@@ -1,0 +1,16 @@
+# --- 無視するもの（GitHubに上げない） ---
+*.pt
+*.npy
+*.mp4
+*.csv
+*.mov
+ultralytics/
+result_output/
+training_data/
+__pycache__/
+.DS_Store
+
+# --- 許可するもの（GitHubに上げる） ---
+!*.py
+!README.md
+!requirements.txt

@@ -1,0 +1,13 @@
+Best Params: {'leakingRate': 0.05033746627909412, 'n_reservoir': 500}
+L_MAX: 561
+
+                    precision    recall  f1-score   support
+
+             chest       0.99      0.99      0.99       344
+             knees       0.99      0.98      0.99       303
+change of position       0.96      0.99      0.97       228
+            pillow       0.99      0.97      0.98       295
+
+          accuracy                           0.98      1170
+         macro avg       0.98      0.98      0.98      1170
+      weighted avg       0.98      0.98      0.98      1170
